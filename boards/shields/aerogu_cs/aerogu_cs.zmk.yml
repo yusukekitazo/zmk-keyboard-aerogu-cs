@@ -1,0 +1,12 @@
+file_format: "1"
+id: aerogu_cs
+name: aerogu_cs
+type: shield
+url: https://github.com/yusukekitazo/zmk-keyboard-aerogu-cs
+requires: [seeed_xiao]
+features:
+  - keys
+  - pointer
+siblings:
+  - aerogu_cs_left
+  - aerogu_cs_right

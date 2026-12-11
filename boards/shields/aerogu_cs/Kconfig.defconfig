@@ -1,0 +1,31 @@
+if SHIELD_AEROGU_CS_LEFT || SHIELD_AEROGU_CS_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+config NFCT_PINS_AS_GPIOS
+    default y
+
+config BT_BAS
+    default y
+
+config ZMK_BATTERY_REPORTING
+    default y
+
+endif
+
+if SHIELD_AEROGU_CS_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "AeroguCS"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY
+    default y
+
+endif
